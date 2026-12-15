@@ -1,0 +1,288 @@
+{
+  "Task": "T5",
+  "Task 이름": "L90K7OpenTheMicrowave",
+  "Language Instruction": "Open the microwave.",
+  "역할": "Articulated Appliance Manipulation",
+  "역할에 대한 상세 설명": "전자레인지의 회전식 문을 열어 서랍과 다른 관절 기하 및 손잡이 상호작용을 평가한다. 기존 T5와 동일.",
+  "LIBERO 레이아웃 번호": "libero-1-1",
+  "source_task_index": 44,
+  "episodes": 50,
+  "frames": 40753,
+  "match": "exact",
+  "layout_evidence": "Verified for all 50 episodes per task against public raw HDF5 data.attrs.env_args layout_id/style_id; matched by complete state/action/processed_action arrays.",
+  "usd": "./environments/T05.usd",
+  "table_top_m": 0.72,
+  "original_table_top_m": 0.7509999701976775,
+  "robot_base_world": [
+    2.44,
+    -1.43,
+    0.0
+  ],
+  "robot_yaw_rad": -1.5707963267948966,
+  "objects": [
+    {
+      "name": "plate",
+      "asset": ".assets/lightwheel/object/Plate012/Plate012.usd",
+      "prim": "/World/Objects/plate",
+      "aabb": [
+        [
+          2.61482132106093,
+          -2.3916320437408376,
+          0.722
+        ],
+        [
+          2.8894093248155457,
+          -2.1176580423332143,
+          0.7519390004947781
+        ]
+      ],
+      "center": [
+        2.752115322938238,
+        -2.254645043037026,
+        0.736969500247389
+      ],
+      "source_name": "plate"
+    },
+    {
+      "name": "white_bowl",
+      "asset": ".assets/lightwheel/object/Bowl011/Bowl011.usd",
+      "prim": "/World/Objects/white_bowl",
+      "aabb": [
+        [
+          1.7106763836075243,
+          -2.5251914935316666,
+          0.722
+        ],
+        [
+          1.9006763812233385,
+          -2.33517449369093,
+          0.8020000019371509
+        ]
+      ],
+      "center": [
+        1.8056763824154314,
+        -2.4301829936112984,
+        0.7620000009685755
+      ],
+      "source_name": "white_bowl",
+      "restored_from_source_inventory": true
+    }
+  ],
+  "fixtures": [
+    {
+      "name": "microwave",
+      "prim": "/World/Scene/microwave_axis_group_1",
+      "aabb": [
+        [
+          1.9694137400102996,
+          -2.369184388720476,
+          0.722000000000001
+        ],
+        [
+          2.3567862599896996,
+          -2.0820156112795294,
+          0.9313933372099459
+        ]
+      ]
+    }
+  ],
+  "head_camera_ray_robot_frame": {
+    "origin": [
+      0.34574778035581427,
+      -0.000339996492000008,
+      1.3913263878138322
+    ],
+    "direction": [
+      0.4226182641968916,
+      -2.220446049250313e-16,
+      -0.906307785891309
+    ],
+    "table_intersection": [
+      0.6587924183299122,
+      -0.0003399964920001725,
+      0.72
+    ],
+    "real_head_1_deg": -35,
+    "usd_baked_head_1_deg": 35
+  },
+  "scene_status": "adapted deterministic task scene; not reconstruction of source episode; dynamics and task success require validation",
+  "fixed_robot_joints": [
+    "base",
+    "torso_0..5",
+    "head_0..1"
+  ],
+  "ready_arm_joint_radians": {
+    "left_arm_0": 0.2617993877991494,
+    "left_arm_1": 1.1344640137963142,
+    "left_arm_2": 0.2617993877991494,
+    "left_arm_3": -2.007128639793479,
+    "left_arm_4": -1.3089969389957472,
+    "left_arm_5": -1.1344640137963142,
+    "left_arm_6": -0.08726646259971647,
+    "right_arm_0": 0.2617993877991494,
+    "right_arm_1": -1.1344640137963142,
+    "right_arm_2": -0.2617993877991494,
+    "right_arm_3": -2.007128639793479,
+    "right_arm_4": 1.3089969389957472,
+    "right_arm_5": -1.1344640137963142,
+    "right_arm_6": -0.08726646259971647
+  },
+  "layout_revisions": [
+    {
+      "date": "2026-09-29",
+      "reason": "T5: microwave faces the robot on the right; handle in reach of the right arm",
+      "moves": [
+        {
+          "name": "microwave",
+          "kind": "fixtures",
+          "from_robot_xy": [
+            0.5600000000000014,
+            -0.25000000000000133
+          ],
+          "to_robot_xy": [
+            0.7355924074116549,
+            -0.22994647500107535
+          ],
+          "yaw_added_deg": -36.8,
+          "reanchored_joints": 1
+        }
+      ]
+    },
+    {
+      "date": "2026-09-29",
+      "reason": "T5: handle at (0.66, -0.36) so the right arm follows the door arc to 60 deg",
+      "moves": [
+        {
+          "name": "microwave",
+          "kind": "fixtures",
+          "from_robot_xy": [
+            0.7355924074116549,
+            -0.22994647500107535
+          ],
+          "to_robot_xy": [
+            0.7956000000000027,
+            -0.27690000000000037
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 1
+        }
+      ]
+    },
+    {
+      "date": "2026-09-29",
+      "reason": "T5: authored layout = randomization sample (seed 0) with targets at nominal",
+      "moves": [
+        {
+          "name": "plate",
+          "kind": "objects",
+          "from_robot_xy": [
+            0.55,
+            0.3500000000000001
+          ],
+          "to_robot_xy": [
+            0.824645043037026,
+            0.31211532293823785
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 0
+        },
+        {
+          "name": "white_bowl",
+          "kind": "objects",
+          "from_robot_xy": [
+            0.5995077707772614,
+            0.09451105502451451
+          ],
+          "to_robot_xy": [
+            1.0001829936112985,
+            -0.6343236175845686
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 0
+        }
+      ]
+    }
+  ],
+  "randomization": {
+    "frame": "robot base (x forward, y left); object AABB centre; yaw about vertical",
+    "min_gap_m": 0.03,
+    "table": {
+      "x": [
+        0.36,
+        1.15
+      ],
+      "y": [
+        -0.74,
+        0.74
+      ]
+    },
+    "objects": {
+      "plate": {
+        "x": [
+          0.4,
+          1.1
+        ],
+        "y": [
+          -0.68,
+          0.68
+        ],
+        "yaw_deg": [
+          -180,
+          180
+        ]
+      },
+      "white_bowl": {
+        "x": [
+          0.4,
+          1.1
+        ],
+        "y": [
+          -0.68,
+          0.68
+        ],
+        "yaw_deg": [
+          -180,
+          180
+        ]
+      }
+    },
+    "keep_out": [
+      {
+        "name": "ready-pose left gripper",
+        "x": [
+          0.3,
+          0.47
+        ],
+        "y": [
+          0.19,
+          0.43
+        ],
+        "distractors_only": true
+      },
+      {
+        "name": "ready-pose right gripper",
+        "x": [
+          0.3,
+          0.47
+        ],
+        "y": [
+          -0.43,
+          -0.19
+        ],
+        "distractors_only": true
+      },
+      {
+        "name": "door sweep + right arm",
+        "x": [
+          0.33,
+          0.73
+        ],
+        "y": [
+          -0.48,
+          -0.02
+        ]
+      }
+    ],
+    "basis": "microwave faces the robot on the right (handle (0.66,-0.36), hinge (0.705,-0.095)); right arm pulls the door ~15 deg then pushes it open from behind the free edge; plate/bowl are distractors"
+  }
+}

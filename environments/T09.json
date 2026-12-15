@@ -1,0 +1,508 @@
+{
+  "Task": "T9",
+  "Task 이름": "L10K4PutTheBlackBowlInTheBottomDrawerOfTheCabinetAndCloseIt",
+  "Language Instruction": "Put the black bowl in the bottom drawer of the cabinet and close it.",
+  "역할": "Long-Horizon Sequential Manipulation",
+  "역할에 대한 상세 설명": "그릇 집기, 아래 서랍 내부 배치, 서랍 닫기의 순차 의존성을 평가한다. X7S에 없는 머그 넣고 전자레인지 닫기 T9를 대체하며 회전문 대신 직선 서랍을 사용하므로 완전 동일 조건은 아니다.",
+  "LIBERO 레이아웃 번호": "libero-1-1",
+  "source_task_index": 1,
+  "episodes": 50,
+  "frames": 88389,
+  "match": "similar",
+  "layout_evidence": "Verified for all 50 episodes per task against public raw HDF5 data.attrs.env_args layout_id/style_id; matched by complete state/action/processed_action arrays.",
+  "usd": "./environments/T09.usd",
+  "table_top_m": 0.72,
+  "original_table_top_m": 0.7509999701976775,
+  "robot_base_world": [
+    2.44,
+    -1.43,
+    0.0
+  ],
+  "robot_yaw_rad": -1.5707963267948966,
+  "objects": [
+    {
+      "name": "bowl",
+      "asset": ".assets/lightwheel/object/Bowl008/Bowl008.usd",
+      "prim": "/World/Objects/bowl",
+      "aabb": [
+        [
+          2.676895699799061,
+          -1.9931043002009392,
+          0.7220000000000003
+        ],
+        [
+          2.803104300200939,
+          -1.8668956997990607,
+          0.7796890993863351
+        ]
+      ],
+      "center": [
+        2.74,
+        -1.93,
+        0.7508445496931677
+      ],
+      "source_name": "akita_black_bowl"
+    },
+    {
+      "name": "wine_bottle",
+      "asset": ".assets/lightwheel/object/Bottle054/Bottle054.usd",
+      "prim": "/World/Objects/wine_bottle",
+      "aabb": [
+        [
+          2.7176193225291114,
+          -2.289181044123261,
+          0.722
+        ],
+        [
+          2.786611323347364,
+          -2.2201090419507907,
+          0.9760607929229737
+        ]
+      ],
+      "center": [
+        2.752115322938238,
+        -2.254645043037026,
+        0.8490303964614868
+      ],
+      "source_name": "wine_bottle",
+      "restored_from_source_inventory": true
+    }
+  ],
+  "fixtures": [
+    {
+      "name": "storage_furniture",
+      "prim": "/World/Scene/storage_furniture_right_group_1",
+      "aabb": [
+        [
+          2.2502682767592743,
+          -2.312387711522689,
+          0.7219999999999996
+        ],
+        [
+          2.6297317232407287,
+          -1.81361228847731,
+          1.0431410621779662
+        ]
+      ]
+    },
+    {
+      "name": "winerack_left_group_1",
+      "source_name": "winerack_left_group_1",
+      "prim": "/World/Scene/winerack_left_group_1",
+      "aabb": [
+        [
+          1.7770110562166104,
+          -2.387008034626252,
+          0.722
+        ],
+        [
+          2.1065820950073895,
+          -2.046999270856891,
+          1.021005133536372
+        ]
+      ],
+      "center": [
+        1.941796575612,
+        -2.2170036527415715,
+        0.8715025667681859
+      ],
+      "restored_from_source_inventory": true
+    }
+  ],
+  "head_camera_ray_robot_frame": {
+    "origin": [
+      0.34574778035581427,
+      -0.000339996492000008,
+      1.3913263878138322
+    ],
+    "direction": [
+      3.6732051031939217e-06,
+      0.9999999999932537,
+      0.0
+    ],
+    "table_intersection": [
+      0.6587924183299122,
+      -0.0003399964920001725,
+      0.72
+    ],
+    "real_head_1_deg": -35,
+    "usd_baked_head_1_deg": 35
+  },
+  "scene_status": "adapted deterministic task scene; not reconstruction of source episode; dynamics and task success require validation",
+  "fixed_robot_joints": [
+    "base",
+    "torso_0..5",
+    "head_0..1"
+  ],
+  "ready_arm_joint_radians": {
+    "left_arm_0": 0.2617993877991494,
+    "left_arm_1": 1.1344640137963142,
+    "left_arm_2": 0.2617993877991494,
+    "left_arm_3": -2.007128639793479,
+    "left_arm_4": -1.3089969389957472,
+    "left_arm_5": -1.1344640137963142,
+    "left_arm_6": -0.08726646259971647,
+    "right_arm_0": 0.2617993877991494,
+    "right_arm_1": -1.1344640137963142,
+    "right_arm_2": -0.2617993877991494,
+    "right_arm_3": -2.007128639793479,
+    "right_arm_4": 1.3089969389957472,
+    "right_arm_5": -1.1344640137963142,
+    "right_arm_6": -0.08726646259971647
+  },
+  "layout_revisions": [
+    {
+      "date": "2026-09-29",
+      "reason": "T9: cabinet back/right so the open bottom drawer is reachable and closable",
+      "moves": [
+        {
+          "name": "storage_furniture",
+          "kind": "fixtures",
+          "from_robot_xy": [
+            0.5738977485357155,
+            -0.12000000000000055
+          ],
+          "to_robot_xy": [
+            0.820000000000001,
+            -0.09999999999999742
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 1
+        }
+      ]
+    },
+    {
+      "date": "2026-09-29",
+      "reason": "T9: cabinet face at x 0.68, centred, so the open bottom drawer lies in the arms' top-down workspace",
+      "moves": [
+        {
+          "name": "storage_furniture",
+          "kind": "fixtures",
+          "from_robot_xy": [
+            0.820000000000001,
+            -0.09999999999999742
+          ],
+          "to_robot_xy": [
+            0.7129999999999999,
+            -1.3322676295501878e-15
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 1
+        }
+      ]
+    },
+    {
+      "date": "2026-09-29",
+      "reason": "T9: cabinet face at x 0.60 so pushing the bottom drawer shut stays in reach; bowl and wine bottle clear of the open drawer",
+      "moves": [
+        {
+          "name": "storage_furniture",
+          "kind": "fixtures",
+          "from_robot_xy": [
+            0.7129999999999999,
+            -1.3322676295501878e-15
+          ],
+          "to_robot_xy": [
+            0.6329999999999989,
+            1.3322676295501878e-15
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 1
+        },
+        {
+          "name": "bowl",
+          "kind": "objects",
+          "from_robot_xy": [
+            0.5000000000000007,
+            0.23000000000000176
+          ],
+          "to_robot_xy": [
+            0.5000000000000007,
+            0.2999999999999985
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 0
+        },
+        {
+          "name": "wine_bottle",
+          "kind": "objects",
+          "from_robot_xy": [
+            0.6265352719431292,
+            0.13400705662573342
+          ],
+          "to_robot_xy": [
+            0.5199999999999987,
+            -0.42000000000000126
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-09-29",
+      "reason": "T9: fixtures into RB-Y1 workspace",
+      "moves": [
+        {
+          "name": "storage_furniture",
+          "kind": "fixtures",
+          "from_robot_xy": [
+            0.6329999999999989,
+            1.3322676295501878e-15
+          ],
+          "to_robot_xy": [
+            0.6329999999999998,
+            -1.3322676295501878e-15
+          ],
+          "yaw_added_deg": 0,
+          "reanchored_joints": 1
+        }
+      ]
+    },
+    {
+      "date": "2026-09-29",
+      "reason": "T9: authored layout = randomization sample (seed 0) with targets at nominal",
+      "moves": [
+        {
+          "name": "bowl",
+          "kind": "objects",
+          "from_robot_xy": [
+            0.5000000000000007,
+            0.2999999999999985
+          ],
+          "to_robot_xy": [
+            0.5,
+            0.2999999999999994
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 0
+        },
+        {
+          "name": "wine_bottle",
+          "kind": "objects",
+          "from_robot_xy": [
+            0.5199999999999987,
+            -0.42000000000000126
+          ],
+          "to_robot_xy": [
+            0.41156934486997043,
+            0.4260475253123719
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-09-29",
+      "reason": "T9: fixtures into RB-Y1 workspace",
+      "moves": [
+        {
+          "name": "storage_furniture",
+          "kind": "fixtures",
+          "from_robot_xy": [
+            0.6329999999999998,
+            -1.3322676295501878e-15
+          ],
+          "to_robot_xy": [
+            0.6329999999999998,
+            1.3322676295501878e-15
+          ],
+          "yaw_added_deg": 0,
+          "reanchored_joints": 1
+        }
+      ]
+    },
+    {
+      "date": "2026-09-29",
+      "reason": "T9: fixtures into RB-Y1 workspace",
+      "moves": [
+        {
+          "name": "storage_furniture",
+          "kind": "fixtures",
+          "from_robot_xy": [
+            0.6329999999999998,
+            1.3322676295501878e-15
+          ],
+          "to_robot_xy": [
+            0.6329999999999998,
+            -1.3322676295501878e-15
+          ],
+          "yaw_added_deg": 0,
+          "reanchored_joints": 1
+        }
+      ]
+    },
+    {
+      "date": "2026-09-29",
+      "reason": "T9: authored layout = randomization sample (seed 0) with targets at nominal",
+      "moves": [
+        {
+          "name": "bowl",
+          "kind": "objects",
+          "from_robot_xy": [
+            0.5,
+            0.2999999999999994
+          ],
+          "to_robot_xy": [
+            0.5,
+            0.30000000000000115
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 0
+        },
+        {
+          "name": "wine_bottle",
+          "kind": "objects",
+          "from_robot_xy": [
+            0.41156934486997043,
+            0.4260475253123719
+          ],
+          "to_robot_xy": [
+            1.0545506966514375,
+            0.42956083360528385
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-09-29",
+      "reason": "T9: fixtures into RB-Y1 workspace",
+      "moves": [
+        {
+          "name": "storage_furniture",
+          "kind": "fixtures",
+          "from_robot_xy": [
+            0.6329999999999998,
+            -1.3322676295501878e-15
+          ],
+          "to_robot_xy": [
+            0.6329999999999998,
+            1.3322676295501878e-15
+          ],
+          "yaw_added_deg": 0,
+          "reanchored_joints": 1
+        }
+      ]
+    },
+    {
+      "date": "2026-09-29",
+      "reason": "T9: authored layout = randomization sample (seed 0) with targets at nominal",
+      "moves": [
+        {
+          "name": "bowl",
+          "kind": "objects",
+          "from_robot_xy": [
+            0.5,
+            0.30000000000000115
+          ],
+          "to_robot_xy": [
+            0.5,
+            0.30000000000000027
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 0
+        },
+        {
+          "name": "wine_bottle",
+          "kind": "objects",
+          "from_robot_xy": [
+            1.0545506966514375,
+            0.42956083360528385
+          ],
+          "to_robot_xy": [
+            0.824645043037026,
+            0.31211532293823785
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 0
+        }
+      ]
+    }
+  ],
+  "randomization": {
+    "frame": "robot base (x forward, y left); object AABB centre; yaw about vertical",
+    "min_gap_m": 0.03,
+    "objects": {
+      "bowl": {
+        "x": [
+          0.48,
+          0.56
+        ],
+        "y": [
+          0.27,
+          0.35
+        ],
+        "yaw_deg": [
+          -180,
+          180
+        ],
+        "target": true
+      },
+      "wine_bottle": {
+        "x": [
+          0.4,
+          1.1
+        ],
+        "y": [
+          -0.68,
+          0.68
+        ],
+        "yaw_deg": [
+          -180,
+          180
+        ]
+      }
+    },
+    "keep_out": [
+      {
+        "name": "drawer-closing hand",
+        "x": [
+          0.3,
+          0.45
+        ],
+        "y": [
+          -0.22,
+          0.22
+        ]
+      },
+      {
+        "name": "ready-pose left gripper",
+        "x": [
+          0.3,
+          0.47
+        ],
+        "y": [
+          0.19,
+          0.43
+        ],
+        "distractors_only": true
+      },
+      {
+        "name": "ready-pose right gripper",
+        "x": [
+          0.3,
+          0.47
+        ],
+        "y": [
+          -0.43,
+          -0.19
+        ],
+        "distractors_only": true
+      }
+    ],
+    "basis": "open bottom drawer (face x 0.60) inside the top-down workspace; bowl picked by the left arm; drawer pushed shut near-horizontally",
+    "table": {
+      "x": [
+        0.36,
+        1.15
+      ],
+      "y": [
+        -0.74,
+        0.74
+      ]
+    }
+  }
+}

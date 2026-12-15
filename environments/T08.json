@@ -1,0 +1,359 @@
+{
+  "Task": "T8",
+  "Task 이름": "L90K2StackTheMiddleBlackBowlOnTheBackBlackBowl",
+  "Language Instruction": "Stack the black bowl in the middle on the black bowl at the back.",
+  "역할": "Precision Stacking",
+  "역할에 대한 상세 설명": "여러 유사 그릇의 가운데·뒤 관계를 구분하고 정밀 적층하여 위치 정확도와 물체 상호작용을 평가한다. 기존 T8과 동일.",
+  "LIBERO 레이아웃 번호": "libero-1-1",
+  "source_task_index": 26,
+  "episodes": 50,
+  "frames": 33232,
+  "match": "exact",
+  "layout_evidence": "Verified for all 50 episodes per task against public raw HDF5 data.attrs.env_args layout_id/style_id; matched by complete state/action/processed_action arrays.",
+  "usd": "./environments/T08.usd",
+  "table_top_m": 0.72,
+  "original_table_top_m": 0.7509999701976775,
+  "robot_base_world": [
+    2.44,
+    -1.43,
+    0.0
+  ],
+  "robot_yaw_rad": -1.5707963267948966,
+  "objects": [
+    {
+      "name": "front_bowl",
+      "asset": ".assets/lightwheel/object/Bowl008/Bowl008.usd",
+      "prim": "/World/Objects/front_bowl",
+      "aabb": [
+        [
+          2.147880799770356,
+          -1.942119200229644,
+          0.722
+        ],
+        [
+          2.2921192002296458,
+          -1.7978807997703545,
+          0.7879303992986678
+        ]
+      ],
+      "center": [
+        2.2200000000000006,
+        -1.8699999999999992,
+        0.7549651996493338
+      ],
+      "source_name": "akita_black_bowl_front"
+    },
+    {
+      "name": "middle_bowl",
+      "asset": ".assets/lightwheel/object/Bowl008/Bowl008.usd",
+      "prim": "/World/Objects/middle_bowl",
+      "aabb": [
+        [
+          2.4278807997703553,
+          -2.0221192002296453,
+          0.722
+        ],
+        [
+          2.572119200229645,
+          -1.877880799770356,
+          0.7879303992986678
+        ]
+      ],
+      "center": [
+        2.5,
+        -1.9500000000000006,
+        0.7549651996493338
+      ],
+      "source_name": "akita_black_bowl_middle"
+    },
+    {
+      "name": "back_bowl",
+      "asset": ".assets/lightwheel/object/Bowl008/Bowl008.usd",
+      "prim": "/World/Objects/back_bowl",
+      "aabb": [
+        [
+          2.567880799770355,
+          -2.1421192002296445,
+          0.722
+        ],
+        [
+          2.712119200229645,
+          -1.9978807997703552,
+          0.7879303992986678
+        ]
+      ],
+      "center": [
+        2.6399999999999997,
+        -2.07,
+        0.7549651996493338
+      ],
+      "source_name": "akita_black_bowl_back"
+    },
+    {
+      "name": "plate",
+      "asset": ".assets/lightwheel/object/Plate012/Plate012.usd",
+      "prim": "/World/Objects/plate",
+      "aabb": [
+        [
+          2.1445074719188533,
+          -2.3977565787406894,
+          0.722
+        ],
+        [
+          2.419095475673469,
+          -2.123782577333066,
+          0.7519390004947781
+        ]
+      ],
+      "center": [
+        2.281801473796161,
+        -2.2607695780368777,
+        0.736969500247389
+      ],
+      "source_name": "plate"
+    }
+  ],
+  "fixtures": [
+    {
+      "name": "storage_furniture_right_group_1",
+      "source_name": "storage_furniture_right_group_1",
+      "prim": "/World/Scene/storage_furniture_right_group_1",
+      "aabb": [
+        [
+          2.789511056216606,
+          -2.3985701909737003,
+          0.7219999999999996
+        ],
+        [
+          3.1689745026980605,
+          -2.0719992708568924,
+          1.0431410621779662
+        ]
+      ],
+      "center": [
+        2.9792427794573335,
+        -2.2352847309152963,
+        0.8825705310889829
+      ],
+      "restored_from_source_inventory": true
+    }
+  ],
+  "head_camera_ray_robot_frame": {
+    "origin": [
+      0.34574778035581427,
+      -0.000339996492000008,
+      1.3913263878138322
+    ],
+    "direction": [
+      0.4226182641968916,
+      -2.220446049250313e-16,
+      -0.906307785891309
+    ],
+    "table_intersection": [
+      0.6587924183299122,
+      -0.0003399964920001725,
+      0.72
+    ],
+    "real_head_1_deg": -35,
+    "usd_baked_head_1_deg": 35
+  },
+  "scene_status": "adapted deterministic task scene; not reconstruction of source episode; dynamics and task success require validation",
+  "fixed_robot_joints": [
+    "base",
+    "torso_0..5",
+    "head_0..1"
+  ],
+  "ready_arm_joint_radians": {
+    "left_arm_0": 0.2617993877991494,
+    "left_arm_1": 1.1344640137963142,
+    "left_arm_2": 0.2617993877991494,
+    "left_arm_3": -2.007128639793479,
+    "left_arm_4": -1.3089969389957472,
+    "left_arm_5": -1.1344640137963142,
+    "left_arm_6": -0.08726646259971647,
+    "right_arm_0": 0.2617993877991494,
+    "right_arm_1": -1.1344640137963142,
+    "right_arm_2": -0.2617993877991494,
+    "right_arm_3": -2.007128639793479,
+    "right_arm_4": 1.3089969389957472,
+    "right_arm_5": -1.1344640137963142,
+    "right_arm_6": -0.08726646259971647
+  },
+  "randomization": {
+    "frame": "robot base (x forward, y left); object AABB centre; yaw about vertical",
+    "min_gap_m": 0.03,
+    "table": {
+      "x": [
+        0.36,
+        1.15
+      ],
+      "y": [
+        -0.74,
+        0.74
+      ]
+    },
+    "objects": {
+      "front_bowl": {
+        "x": [
+          0.4,
+          0.48
+        ],
+        "y": [
+          -0.35,
+          -0.1
+        ],
+        "yaw_deg": [
+          -180,
+          180
+        ],
+        "target": true
+      },
+      "middle_bowl": {
+        "x": [
+          0.5,
+          0.56
+        ],
+        "y": [
+          -0.02,
+          0.1
+        ],
+        "yaw_deg": [
+          -180,
+          180
+        ],
+        "target": true
+      },
+      "back_bowl": {
+        "x": [
+          0.6,
+          0.68
+        ],
+        "y": [
+          0.14,
+          0.26
+        ],
+        "yaw_deg": [
+          -180,
+          180
+        ],
+        "target": true
+      },
+      "plate": {
+        "x": [
+          0.4,
+          1.1
+        ],
+        "y": [
+          -0.68,
+          0.68
+        ],
+        "yaw_deg": [
+          -180,
+          180
+        ]
+      }
+    },
+    "order": [
+      {
+        "axis": "x",
+        "names": [
+          "front_bowl",
+          "middle_bowl",
+          "back_bowl"
+        ],
+        "min_step_m": 0.06
+      }
+    ],
+    "keep_out": [
+      {
+        "name": "ready-pose left gripper",
+        "x": [
+          0.3,
+          0.47
+        ],
+        "y": [
+          0.19,
+          0.43
+        ],
+        "distractors_only": true
+      },
+      {
+        "name": "ready-pose right gripper",
+        "x": [
+          0.3,
+          0.47
+        ],
+        "y": [
+          -0.43,
+          -0.19
+        ],
+        "distractors_only": true
+      }
+    ],
+    "basis": "left arm stacks the middle bowl (centre) on the back bowl (left, farthest); front<middle<back along x keeps the instruction's depth order; back-bowl range keeps ready-pose grippers >0.3 m from the stack"
+  },
+  "layout_revisions": [
+    {
+      "date": "2026-09-29",
+      "reason": "T8: authored layout = randomization sample (seed 0) with targets at nominal",
+      "moves": [
+        {
+          "name": "front_bowl",
+          "kind": "objects",
+          "from_robot_xy": [
+            0.4400000000000006,
+            -0.22999999999999998
+          ],
+          "to_robot_xy": [
+            0.4399999999999993,
+            -0.2199999999999993
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 0
+        },
+        {
+          "name": "middle_bowl",
+          "kind": "objects",
+          "from_robot_xy": [
+            0.53,
+            -4.440892098500626e-16
+          ],
+          "to_robot_xy": [
+            0.5200000000000007,
+            0.06000000000000005
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 0
+        },
+        {
+          "name": "back_bowl",
+          "kind": "objects",
+          "from_robot_xy": [
+            0.6199999999999999,
+            0.22999999999999998
+          ],
+          "to_robot_xy": [
+            0.6399999999999999,
+            0.19999999999999973
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 0
+        },
+        {
+          "name": "plate",
+          "kind": "objects",
+          "from_robot_xy": [
+            0.8499999999999999,
+            -0.25
+          ],
+          "to_robot_xy": [
+            0.8307695780368778,
+            -0.15819852620383879
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 0
+        }
+      ]
+    }
+  ]
+}

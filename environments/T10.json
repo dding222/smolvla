@@ -1,0 +1,505 @@
+{
+  "Task": "T10",
+  "Task 이름": "L10L2PutBothTheAlphabetSoupAndTheTomatoSauceInTheBasket",
+  "Language Instruction": "Pick up the alphabet soup and the tomato sauce, and put them in the basket.",
+  "역할": "Multi-Object Sequential Manipulation",
+  "역할에 대한 상세 설명": "알파벳 수프와 토마토 소스를 각각 바구니에 옮기며 물체 전환과 반복적 조작 순서를 평가한다. 기존 T10과 동일.",
+  "LIBERO 레이아웃 번호": "libero-2-2",
+  "source_task_index": 4,
+  "episodes": 50,
+  "frames": 77906,
+  "match": "exact",
+  "layout_evidence": "Verified for all 50 episodes per task against public raw HDF5 data.attrs.env_args layout_id/style_id; matched by complete state/action/processed_action arrays.",
+  "usd": "./environments/T10.usd",
+  "table_top_m": 0.72,
+  "original_table_top_m": 0.6967464369250779,
+  "robot_base_world": [
+    2.44,
+    -1.43,
+    0.0
+  ],
+  "robot_yaw_rad": -1.5707963267948966,
+  "objects": [
+    {
+      "name": "alphabet_soup",
+      "asset": ".assets/lightwheel/object/AlphabetSoup001/AlphabetSoup001.usd",
+      "prim": "/World/Objects/alphabet_soup",
+      "aabb": [
+        [
+          2.7096183994412417,
+          -1.962885199785232,
+          0.722
+        ],
+        [
+          2.7703816005587574,
+          -1.8971148002147666,
+          0.7961232007741927
+        ]
+      ],
+      "center": [
+        2.7399999999999993,
+        -1.9299999999999993,
+        0.7590616003870964
+      ],
+      "source_name": "alphabet_soup"
+    },
+    {
+      "name": "tomato_sauce",
+      "asset": ".assets/lightwheel/object/Ketchup003/Ketchup003.usd",
+      "prim": "/World/Objects/tomato_sauce",
+      "aabb": [
+        [
+          2.1119999998807897,
+          -1.9580000001192093,
+          0.722
+        ],
+        [
+          2.1680000001192083,
+          -1.9019999998807906,
+          0.7939999998807907
+        ]
+      ],
+      "center": [
+        2.139999999999999,
+        -1.93,
+        0.7579999999403954
+      ],
+      "source_name": "tomato_sauce"
+    },
+    {
+      "name": "basket",
+      "asset": ".assets/lightwheel/object/Basket058/Basket058.usd",
+      "prim": "/World/Objects/basket",
+      "aabb": [
+        [
+          2.312526352852584,
+          -2.168951122462749,
+          0.7220000000000003
+        ],
+        [
+          2.5674736471474184,
+          -1.9310488775372503,
+          0.9433204540312293
+        ]
+      ],
+      "center": [
+        2.4400000000000013,
+        -2.05,
+        0.8326602270156148
+      ],
+      "source_name": "basket"
+    },
+    {
+      "name": "butter",
+      "asset": ".assets/lightwheel/object/Butter001/Butter001.usd",
+      "prim": "/World/Objects/butter",
+      "aabb": [
+        [
+          2.826926691179652,
+          -2.5495506942672517,
+          0.722
+        ],
+        [
+          2.8869266917011926,
+          -2.4195506990356233,
+          0.8020000019371509
+        ]
+      ],
+      "center": [
+        2.8569266914404223,
+        -2.4845506966514375,
+        0.7620000009685755
+      ],
+      "source_name": "butter",
+      "restored_from_source_inventory": true
+    },
+    {
+      "name": "cream_cheese",
+      "asset": ".assets/lightwheel/object/CreamCheeseStick013/CreamCheeseStick013.usd",
+      "prim": "/World/Objects/cream_cheese",
+      "aabb": [
+        [
+          1.7847432097540459,
+          -2.4394659937489553,
+          0.722
+        ],
+        [
+          1.86392270905238,
+          -2.4208999934736415,
+          0.7629549996256828
+        ]
+      ],
+      "center": [
+        1.824332959403213,
+        -2.4301829936112984,
+        0.7424774998128414
+      ],
+      "source_name": "cream_cheese",
+      "restored_from_source_inventory": true
+    },
+    {
+      "name": "milk",
+      "asset": ".assets/lightwheel/object/MilkDrink009/MilkDrink009.usd",
+      "prim": "/World/Objects/milk",
+      "aabb": [
+        [
+          2.8832961773587993,
+          -1.9895589337154762,
+          0.722
+        ],
+        [
+          2.9554961776449016,
+          -1.9163589351281063,
+          0.9124000043869018
+        ]
+      ],
+      "center": [
+        2.9193961775018504,
+        -1.9529589344217912,
+        0.8172000021934509
+      ],
+      "source_name": "milk",
+      "restored_from_source_inventory": true
+    },
+    {
+      "name": "orange_juice",
+      "asset": ".assets/lightwheel/object/OrangeJuice001/OrangeJuice001.usd",
+      "prim": "/World/Objects/orange_juice",
+      "aabb": [
+        [
+          2.255892371276522,
+          -2.2913315783860417,
+          0.722
+        ],
+        [
+          2.31701637197485,
+          -2.2302075776877137,
+          0.8849939973354339
+        ]
+      ],
+      "center": [
+        2.286454371625686,
+        -2.2607695780368777,
+        0.803496998667717
+      ],
+      "source_name": "orange_juice",
+      "restored_from_source_inventory": true
+    }
+  ],
+  "fixtures": [
+    {
+      "name": "ketchup_island_group_1",
+      "source_name": "ketchup_island_group_1",
+      "prim": "/World/Scene/ketchup_island_group_1",
+      "aabb": [
+        [
+          2.7799999999999963,
+          -2.152356569328258,
+          0.7220000000000003
+        ],
+        [
+          2.847496866317951,
+          -2.1075000000000004,
+          0.8796692015301476
+        ]
+      ],
+      "center": [
+        2.813748433158974,
+        -2.129928284664129,
+        0.800834600765074
+      ],
+      "restored_from_source_inventory": true
+    }
+  ],
+  "head_camera_ray_robot_frame": {
+    "origin": [
+      0.34574778035581427,
+      -0.000339996492000008,
+      1.3913263878138322
+    ],
+    "direction": [
+      3.6732051031939217e-06,
+      0.9999999999932537,
+      0.0
+    ],
+    "table_intersection": [
+      0.6587924183299122,
+      -0.0003399964920001725,
+      0.72
+    ],
+    "real_head_1_deg": -35,
+    "usd_baked_head_1_deg": 35
+  },
+  "scene_status": "adapted deterministic task scene; not reconstruction of source episode; dynamics and task success require validation",
+  "fixed_robot_joints": [
+    "base",
+    "torso_0..5",
+    "head_0..1"
+  ],
+  "ready_arm_joint_radians": {
+    "left_arm_0": 0.2617993877991494,
+    "left_arm_1": 1.1344640137963142,
+    "left_arm_2": 0.2617993877991494,
+    "left_arm_3": -2.007128639793479,
+    "left_arm_4": -1.3089969389957472,
+    "left_arm_5": -1.1344640137963142,
+    "left_arm_6": -0.08726646259971647,
+    "right_arm_0": 0.2617993877991494,
+    "right_arm_1": -1.1344640137963142,
+    "right_arm_2": -0.2617993877991494,
+    "right_arm_3": -2.007128639793479,
+    "right_arm_4": 1.3089969389957472,
+    "right_arm_5": -1.1344640137963142,
+    "right_arm_6": -0.08726646259971647
+  },
+  "randomization": {
+    "frame": "robot base (x forward, y left); object AABB centre; yaw about vertical",
+    "min_gap_m": 0.03,
+    "table": {
+      "x": [
+        0.36,
+        1.14
+      ],
+      "y": [
+        -0.69,
+        0.69
+      ]
+    },
+    "objects": {
+      "alphabet_soup": {
+        "x": [
+          0.46,
+          0.54
+        ],
+        "y": [
+          0.26,
+          0.34
+        ],
+        "yaw_deg": [
+          -180,
+          180
+        ],
+        "target": true
+      },
+      "tomato_sauce": {
+        "x": [
+          0.46,
+          0.54
+        ],
+        "y": [
+          -0.34,
+          -0.26
+        ],
+        "yaw_deg": [
+          -180,
+          180
+        ],
+        "target": true
+      },
+      "basket": {
+        "x": [
+          0.58,
+          0.66
+        ],
+        "y": [
+          -0.04,
+          0.04
+        ],
+        "yaw_deg": [
+          -20,
+          20
+        ],
+        "target": true
+      },
+      "butter": {
+        "x": [
+          0.4,
+          1.1
+        ],
+        "y": [
+          -0.66,
+          0.66
+        ],
+        "yaw_deg": [
+          -180,
+          180
+        ]
+      },
+      "cream_cheese": {
+        "x": [
+          0.4,
+          1.1
+        ],
+        "y": [
+          -0.66,
+          0.66
+        ],
+        "yaw_deg": [
+          -180,
+          180
+        ]
+      },
+      "milk": {
+        "x": [
+          0.4,
+          1.1
+        ],
+        "y": [
+          -0.66,
+          0.66
+        ],
+        "yaw_deg": [
+          -180,
+          180
+        ]
+      },
+      "orange_juice": {
+        "x": [
+          0.4,
+          1.1
+        ],
+        "y": [
+          -0.66,
+          0.66
+        ],
+        "yaw_deg": [
+          -180,
+          180
+        ]
+      }
+    },
+    "keep_out": [
+      {
+        "name": "ready-pose left gripper",
+        "x": [
+          0.3,
+          0.47
+        ],
+        "y": [
+          0.19,
+          0.43
+        ],
+        "distractors_only": true
+      },
+      {
+        "name": "ready-pose right gripper",
+        "x": [
+          0.3,
+          0.47
+        ],
+        "y": [
+          -0.43,
+          -0.19
+        ],
+        "distractors_only": true
+      }
+    ],
+    "basis": "both arms: soup on the left (left arm), tomato sauce on the right (right arm), basket centred between them"
+  },
+  "layout_revisions": [
+    {
+      "date": "2026-09-29",
+      "reason": "T10: authored layout = randomization sample (seed 0) with targets at nominal",
+      "moves": [
+        {
+          "name": "alphabet_soup",
+          "kind": "objects",
+          "from_robot_xy": [
+            0.4800000000000013,
+            0.22000000000000197
+          ],
+          "to_robot_xy": [
+            0.49999999999999933,
+            0.2999999999999994
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 0
+        },
+        {
+          "name": "tomato_sauce",
+          "kind": "objects",
+          "from_robot_xy": [
+            0.5200000000000007,
+            1.3322676295501878e-15
+          ],
+          "to_robot_xy": [
+            0.5,
+            -0.30000000000000115
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 0
+        },
+        {
+          "name": "basket",
+          "kind": "objects",
+          "from_robot_xy": [
+            0.6300000000000001,
+            -0.22000000000000153
+          ],
+          "to_robot_xy": [
+            0.6199999999999999,
+            1.3322676295501878e-15
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 0
+        },
+        {
+          "name": "butter",
+          "kind": "objects",
+          "from_robot_xy": [
+            0.6424999976158146,
+            -0.004999999739232042
+          ],
+          "to_robot_xy": [
+            1.0545506966514375,
+            0.4169266914404224
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 0
+        },
+        {
+          "name": "cream_cheese",
+          "kind": "objects",
+          "from_robot_xy": [
+            0.6742830001376572,
+            0.09208974964916461
+          ],
+          "to_robot_xy": [
+            1.0001829936112985,
+            -0.615667040596787
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 0
+        },
+        {
+          "name": "milk",
+          "kind": "objects",
+          "from_robot_xy": [
+            0.6015999992936851,
+            0.0886000001430487
+          ],
+          "to_robot_xy": [
+            0.5229589344217913,
+            0.4793961775018505
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 0
+        },
+        {
+          "name": "orange_juice",
+          "kind": "objects",
+          "from_robot_xy": [
+            0.508062000349164,
+            0.08306200034916156
+          ],
+          "to_robot_xy": [
+            0.8307695780368778,
+            -0.15354562837431374
+          ],
+          "yaw_added_deg": 0.0,
+          "reanchored_joints": 0
+        }
+      ]
+    }
+  ]
+}

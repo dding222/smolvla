@@ -1,0 +1,9 @@
+/pretrained_model/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+/.assets/
+/results/
+__pycache__/
+*.py[cod]
