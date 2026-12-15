@@ -48,7 +48,6 @@ git lfs fsck
 ```bash
 VLA_DATASET_ROOT="$PWD/datasets/vla_lab/merged/RBY1_oracle" \
 VLA_TRAIN_STATE_DROPOUT_PROB=0.2 \
-VLA_TRAIN_VISION_WEIGHT=1 VLA_TRAIN_STATE_WEIGHT=1 \
 ./vla_lab/train_smolvla.sh \
   --output_dir="$PWD/output/base_drop" \
   --batch_size=16 --steps=25000 --seed=1000
@@ -65,9 +64,7 @@ Git LFS로 받은 제출 모델은 저장소 루트의 `pretrained_model/`에 �
   --tasks "T1 T2 T3 T4 T5 T6 T7 T8 T9 T10" \
   --episodes 50 \
   --n-action-steps 50 \
-  --smooth_3diff 10 \
-  --vision-weight 1 \
-  --state-weight 1
+  --smooth_3diff 10
 ```
 
 - `./evaluate.sh`로 같은 설정을 실행할 수 있다. 한 회만 화면으로 보려면 `./evaluate.sh --tasks T3 --episodes 1 --three-view`를 실행한다.
