@@ -2,6 +2,10 @@
 
 Isaac Sim에서 T1~T10을 평가한다. 저장소에는 평가 코드와 장면 설정이 들어 있다. 모델은 별도로 공유하는 `base_drop` 25,000스텝 체크포인트를 사용한다.
 
+## 학습 모델
+
+https://drive.google.com/file/d/1soDIVG7JbLU5DBqCPyRr5Y4c7OJx_Ol2/view?usp=sharing
+
 ## 준비
 
 1. 과제용 Python 3.11 환경을 활성화한다. Isaac Sim 5.1, Isaac Lab, LeRobot 0.4.3, RB-Y1·Lightwheel 에셋과 SmolVLM2-500M-Video-Instruct 캐시가 필요하다.
