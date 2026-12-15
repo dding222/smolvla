@@ -1,5 +1,5 @@
-/pretrained_model/
 *.safetensors
+!/pretrained_model/*.safetensors
 *.ckpt
 *.pt
 *.pth
@@ -7,3 +7,10 @@
 /results/
 __pycache__/
 *.py[cod]
+/pretrained_model.zip
+/datasets/
+/output/
+/outputs/
+/runs/
+checkpoints/
+training_state/
